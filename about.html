@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FITFLEX: Your Personal Fitness Companion</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body, html {
+      width: 100%;
+      height: 100%;
+    }
+
+    .container {
+      width: 100vw;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    header {
+      background: blue;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .sub-header {
+      background: #faebd7;
+      padding: 1rem 2rem;
+    }
+
+    .sub-header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .sub-header h2 {
+      color: rgb(241, 6, 6);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav li a {
+      color: black;
+      text-decoration: none;
+      text-transform: capitalize;
+    }
+
+    nav li a:hover {
+      text-decoration: underline;
+    }
+
+    .sub-header p {
+      text-align: center;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+   
+    #about {
+      padding: 2rem;
+    }
+
+    #about h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .about-wrapper {
+      position: relative;
+      padding-top: 2rem;
+      padding-bottom: 3rem;
+    }
+
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-section img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .about-text {
+      flex: 1 1 400px;
+      text-align: justify;
+    }
+
+    .about-text p {
+      font-weight: bold;
+      font-size: 18px;
+      word-spacing: 5px;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    /* Updated corner labels with more padding from edges */
+    .corner-label-left {
+      position: absolute;
+      top: -30px;
+      left: 30px; /* increased from 10px */
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .corner-label-right {
+      position: absolute;
+      bottom: -30px;
+      right: 30px; /* increased from 10px */
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    footer a i {
+      margin-right: 0.5rem;
+    }
+
+    footer p {
+      margin-top: 1rem;
+      line-height: 1.5;
+    }
+
+  
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+        
+      }
+
+      .about-text {
+        text-align: justify;
+        padding-left: 10%;
+        padding-right: 10%;
+      }
+
+      .about-section img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>FITFLEX: YOUR PERSONAL FITNESS COMPANION</h1>
+    </header>
+
+    <div class="sub-header">
+      <div class="sub-header-content">
+       
+        <h2>ARROW GYM</h2>
+        <nav>
+          <ul>
+            <li><a href="fitnes.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+            <li><a href="reg.html">Reg</a></li>
+          </ul>
+        </nav>
+      </div>
+      <hr />
+      <p>WELCOME TO THE PHOENIX GYM</p>
+    </div>
+
+    <div id="about">
+      <h1>ABOUT US</h1>
+
+      <div class="about-wrapper">
+        <div class="corner-label-left">BEGINNING</div>
+
+        <div class="about-section">
+          <div class="about-text">
+            <p>Going to the gym offers numerous benefits that go beyond just building muscles. First and foremost, it significantly improves physical health by strengthening the heart, lungs, and muscles, while also enhancing flexibility and enduranc            Alongside physical improvements, regular gym workouts are known to support mental well-being, helping to reduce stress and anxiety through the release of feel-good hormones like endorphins.</p>
+          </div>
+          <img src="trs (1).jpg" alt="About Image 1" />
+        </div>
+
+       
+        <div class="about-section">
+          <img src="trs (2).jpg" alt="About Image 2" />
+          <div class="about-text">
+            <p>Gyms are also equipped with a wide range of professional equipment that most people can’t afford or accommodate at home — from treadmills and rowing machines to free weights and resistance bands.This creates a structured workout environment that encourages consistency, focus, and goal-setting without distractions. Many gyms also offer access to personal trainers and fitness coaches who can tailor workouts to your individual needs, ensure proper form, and prevent injury.</p>
+          </div>
+        </div>
+
+        <div class="corner-label-right">END</div>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <div>
+        <a href="https://www.instagram.com/ramesharrowgym?igsh=ajg4anUzMzkxMTB4" target="_blank">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a href="https://wa.me/qr/BTAFHS6OX3GYB1" target="_blank">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://youtube.com/@ramesharrowfitness7595?si=WOkpk1s3THFM9YP7" target="_blank">
+          <i class="fab fa-youtube"></i> YouTube
+        </a>
+      </div>
+      <p>"Your mind will quit a thousand times before your body will."</p>
+    </footer>
+  </div>
+</body>
+</html>
